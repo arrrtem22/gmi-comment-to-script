@@ -1,0 +1,12 @@
+Where do you get ideas for all your app videos?
+
+I built a coffee tracker on my own and want people to find it on TikTok.
+I get this question a lot. My ideas come from my bug list. I record the
+bug before I fix it, then film the same tap again after the fix.
+
+This week my note said "Coffee logs twice". I'd had one coffee. I tapped
+Add once and the count jumped from 0 to 2. After the fix it went from
+0 to 1. I cut the two clips together right on the tap. That's the whole demo.
+
+I rent TikTok accounts on real US devices through Outnumber. It posts my
+content on schedule.

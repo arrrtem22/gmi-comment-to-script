@@ -1,0 +1,20 @@
+{
+  "scenes": [
+    {
+      "say": "My bug list. I hit record before I fix anything.",
+      "show": "Point to the note 'Coffee logs twice'."
+    },
+    {
+      "say": "One tap and apparently I've had two coffees.",
+      "show": "Tap Add in the coffee tracker. 0 jumps to 2."
+    },
+    {
+      "say": "Then I fix it and film the exact same tap.",
+      "show": "Cut on the tap. This time 0 goes to 1."
+    },
+    {
+      "say": "That's my demo. Outnumber posts it on schedule.",
+      "show": "Replay the two taps back to back."
+    }
+  ]
+}
